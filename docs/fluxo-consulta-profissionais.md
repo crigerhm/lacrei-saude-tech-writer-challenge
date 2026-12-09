@@ -188,10 +188,9 @@ O tratamento de dados na saúde digital exige rigor técnico e ético, alinhado 
 | Termo | Definição |
 | :--- | :--- |
 | **Endpoint** | Endereço específico (URL/rota) disponibilizado por uma API para receber requisições e retornar dados. |
-| **Payload** | Conjunto de dados (geralmente em formato JSON) transportado no corpo de uma requisição ou resposta HTTP. |
+| **Payload** | Conjunto de dados (geralmente em formato JSON) transportado no corpo de uma requisição ou resposta HTTP.|
 | **Mock** | Representação simulada ou ilustrativa de uma rota, dado ou comportamento utilizada quando o sistema real não está acessível. |
 | **Cache Hit / Miss** | *Cache Hit* ocorre quando o dado solicitado já está na memória rápida (Valkey); *Cache Miss* ocorre quando é necessário buscar no banco de dados (PostgreSQL). |
-
 | **Migrations** | Arquivos versionados no Django que descrevem alterações na estrutura das tabelas do banco de dados relacional. |
 | **LGPD** | Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), que regula o tratamento de dados pessoais no Brasil. |
 
