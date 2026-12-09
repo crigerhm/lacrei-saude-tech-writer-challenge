@@ -191,3 +191,23 @@ O tratamento de dados na saúde digital exige rigor técnico e ético, alinhado 
 | **Payload** | Conjunto de dados (geralmente em formato JSON) transportado no corpo de uma requisição ou resposta HTTP. |
 | **Mock** | Representação simulada ou ilustrativa de uma rota, dado ou comportamento utilizada quando o sistema real não está acessível. |
 | **Cache Hit / Miss** | *Cache Hit* ocorre quando o dado solicitado já está na memória rápida (Valkey); *Cache Miss* ocorre quando é necessário buscar no banco de dados (PostgreSQL). |
+
+| **Migrations** | Arquivos versionados no Django que descrevem alterações na estrutura das tabelas do banco de dados relacional. |
+| **LGPD** | Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), que regula o tratamento de dados pessoais no Brasil. |
+
+### 6.2 Pontos Pendentes de Validação com o Time Técnico
+Para evoluir esta documentação da versão inicial para a documentação oficial interna, recomenda-se validar com a equipe de engenharia:
+
+1. **Rotas e Versionamento:** Qual é o prefixo oficial e o padrão de versionamento das URLs da API (ex.: `/api/v1/...` ou subdomínio dedicado)?
+2. **Política de Autenticação:** A busca de profissionais é 100% aberta para visitantes não logados ou exige algum tipo de token/chave de cliente?
+3. **Estratégia de Cache (Valkey):** Quais consultas são armazenadas no Amazon ElastiCache (Valkey) e qual é a política de invalidação quando um profissional atualiza o próprio perfil?
+4. **Sincronização entre Repositórios:** Como funciona o fluxo de atualização entre o repositório de *modelos Django compartilhados*, o repositório de *migrations* e o repositório principal da *API*?
+5. **Paginação e Ordenação:** Qual classe de paginação do Django REST Framework é utilizada (`PageNumberPagination` ou `CursorPagination`) e qual é o critério padrão de ordenação dos perfis?
+
+### 6.3 Referências Consultadas
+* [Documentação Oficial — Django REST Framework](https://django-rest-framework.org)
+* [Documentação Oficial — Next.js](https://nextjs.org)
+* [Documentação Oficial — TypeScript](https://typescriptlang.org)
+* [Documentação Oficial — PostgreSQL](https://postgresql.org)
+* [Documentação Oficial — Mermaid.js](https://js.org)
+* [Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)](https://planalto.gov.br)
